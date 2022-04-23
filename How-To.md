@@ -25,3 +25,6 @@ When an Alarm is triggered, it will send a message each time you type `!cal` or 
 ![Untitled4](https://user-images.githubusercontent.com/32539080/164910011-02a2dd8c-2dd6-45d7-84de-f20073bd97ee.png)
 
 "Show to Players" will show the Calendar to the Players.
+
+![Untitled](https://user-images.githubusercontent.com/32539080/164910697-aed9f467-b275-46c9-a76a-ea53525b00a9.png)
+
