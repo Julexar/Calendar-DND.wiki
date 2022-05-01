@@ -2,7 +2,7 @@ Here you can find a quick Guide on how to use the Calendar.
 
 First type `!cal` in the Chat. Make sure that you are a GM in the Game, otherwise this Command won't work for you. Next you can click on any of the various Categories, which will make several Prompts show up, where you can further define how you would like the Calendar to look like.
 
-![Untitled](https://user-images.githubusercontent.com/32539080/164909657-fcac8b2d-2754-46a2-865e-cd3a9d6407ed.png)
+![Untitled](https://user-images.githubusercontent.com/32539080/166145048-fe112cb7-46c7-442b-b27d-3c652a9a7a3a.png)
 
 The buttons next to Day, Month, Year, Hour and Minute can be clicked. Upon clicking them, you will be able to edit the Value within them.
 
@@ -28,3 +28,8 @@ When an Alarm is triggered, it will send a message each time you type `!cal` or 
 
 ![Untitled](https://user-images.githubusercontent.com/32539080/164910697-aed9f467-b275-46c9-a76a-ea53525b00a9.png)
 
+"Random Encounter" will tell you how many Random Encounters there will be (up to 5 Encounters), depending on the Environment.
+
+![Untitled2](https://user-images.githubusercontent.com/32539080/166145170-9c577103-ebbe-48db-a61c-ec8a3f383623.png)
+
+![Untitled3](https://user-images.githubusercontent.com/32539080/166145190-eee1c958-ade5-4096-9823-35e43ddd0303.png)
