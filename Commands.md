@@ -16,7 +16,7 @@
 
 > `--reset` - Will reset all variables.
 
-`!alarm --{number} - Lets the GM set a specific Alarm.
+`!alarm --{number}` - Lets the GM set a specific Alarm.
 
 > `--title {title}` - Sets the title of the Alarm.
 
