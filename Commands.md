@@ -1,4 +1,5 @@
 `!cal` - Shows the menu to the person that issued the Command. GM Menu has more Options.
+`!mwcal` - Shows the menu to the person that issues the Command (Multi-World Calendar only)
 
 > `--world {world}` - Allows the GM to change the world to one of the Options: Eberron, Faerun, Greyhawk, Modern, Tal'Dorei
 
