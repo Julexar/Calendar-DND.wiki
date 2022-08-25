@@ -1,4 +1,7 @@
+**v4.3 & below**
 `!cal` - Shows the menu to the person that issued the Command. GM Menu has more Options.
+
+**v5.1 & above**
 
 `!mwcal` - Shows the menu to the person that issues the Command (Multi-World Calendar only)
 
