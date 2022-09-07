@@ -2,7 +2,7 @@
 
 `!cal` - Shows the menu to the person that issued the Command. GM Menu has more Options.
 
-**v5.1 & above**
+**v5.2 & above**
 
 `!mwcal` - Shows the menu to the person that issues the Command (Multi-World Calendar only)
 
@@ -24,12 +24,18 @@
 
 `!showcal` - Shows the Calendar to the Players.
 
-`!alarm --{number}` - Lets the GM set a specific Alarm.
+`!alarm` - Pulls up the Alarm Menu
 
-> `--title {title}` - Sets the title of the Alarm.
+>    `--{number}` - Lets you view a specific Alarm
 
-> `--date {date}` - Sets the Alarm to a certain date. This uses the following format: DD.MM.YYYY (type the name of the month, number support coming soon)
+>    `--new` - Lets you create a new Alarm
 
-> `--time {time}` - Sets the Alarm to a certain time. This uses the following format (24 Hour): HH:MM
+>    `--set {number}` - Lets you set a specific Alarm
+
+>     `--title {title}` - Sets the title of the Alarm.
+
+>     `--date {date}` - Sets the Alarm to a certain date. This uses the following format: DD.MM.YYYY (type the name of the month, number support coming soon)
+
+>     `--time {time}` - Sets the Alarm to a certain time. This uses the following format (24 Hour): HH:MM
 
 **IMPORTANT:** exclude the brackets {}
