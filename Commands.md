@@ -32,7 +32,7 @@
 
 >    `--set {number}` - Lets you set a specific Alarm
 
->     `--title {title}` - Sets the title of the Alarm.
+>     --title {title} - Sets the title of the Alarm.
 
 >     --date {date} - Sets the Alarm to a certain date. This uses the following format: DD.MM.YYYY (type the name of the month, number support coming soon)
 
