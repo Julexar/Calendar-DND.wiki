@@ -34,8 +34,8 @@
 
 >     `--title {title}` - Sets the title of the Alarm.
 
->     `--date {date}` - Sets the Alarm to a certain date. This uses the following format: DD.MM.YYYY (type the name of the month, number support coming soon)
+>     --date {date} - Sets the Alarm to a certain date. This uses the following format: DD.MM.YYYY (type the name of the month, number support coming soon)
 
->     `--time {time}` - Sets the Alarm to a certain time. This uses the following format (24 Hour): HH:MM
+>     --time {time} - Sets the Alarm to a certain time. This uses the following format (24 Hour): HH:MM
 
 **IMPORTANT:** exclude the brackets {}
